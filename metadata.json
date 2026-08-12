@@ -1,0 +1,6 @@
+{
+  "name": "Nexus ERP Multi-Segmento",
+  "description": "Sistema ERP completo multi-segmento com PDV Rápido e Fiscal, Estoque em Tempo Real, Sugestão de Compra, DRE, Boletos, NFC-e, Comandas, Controle de Fiados, Comissões e Vitrine WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
